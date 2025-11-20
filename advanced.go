@@ -53,14 +53,14 @@ func exampleDeferPanicRecover() {
 	fmt.Println("Program continues after recovery")
 	
 	fmt.Println("\n5. Recover Example")
-	result := divide(10, 0)
+	result := divideSimple(10, 0)
 	fmt.Printf("Division result: %d\n", result)
 	
-	result = divide(10, 2)
+	result = divideSimple(10, 2)
 	fmt.Printf("Division result: %d\n", result)
 }
 
-func divide(a, b int) (result int) {
+func divideSimple(a, b int) (result int) {
 	defer func() {
 		if r := recover(); r != nil {
 			fmt.Printf("Recovered in divide: %v\n", r)

@@ -34,11 +34,21 @@ This CLI covers 20 essential Go topics:
 19. **Context** - Request-scoped values, cancellation, timeouts
 20. **Worker Pool Pattern** - Concurrent task processing
 
+### Networking & Real-Time Communication
+21. **WebRTC** - Peer connections, data channels, media tracks
+22. **gRPC** - RPC framework, streaming, interceptors
+
 ## Installation
 
 ```bash
 # Clone or navigate to the project directory
 cd learn-golang
+
+# Install dependencies
+go mod download
+
+# For gRPC examples, generate proto files (optional):
+# protoc --go_out=. --go-grpc_out=. greeter.proto
 
 # Run the application
 go run .
@@ -74,6 +84,8 @@ learn-golang/
 ├── pointers.go         # Pointer examples
 ├── concurrency.go      # Goroutines, channels, mutex, waitgroups
 ├── advanced.go         # Generics, context, worker pools, error handling
+├── networking.go       # WebRTC and gRPC examples
+├── greeter.proto       # Protocol Buffer definition for gRPC
 ├── go.mod              # Go module file
 └── README.md           # This file
 ```

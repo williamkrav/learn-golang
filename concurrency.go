@@ -193,7 +193,7 @@ func exampleChannelSelect() {
 	
 	fmt.Println("\n2. Select with Default")
 	messages := make(chan string)
-	signals := make(chan bool)
+	// signals := make(chan bool)
 	
 	select {
 	case msg := <-messages:

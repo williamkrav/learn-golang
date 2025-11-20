@@ -59,6 +59,7 @@ func displayMenu() {
 	fmt.Println("18. Generics (Go 1.18+)")
 	fmt.Println("19. Context Package")
 	fmt.Println("20. Worker Pool Pattern")
+	fmt.Println("21. Networking (WebRTC & gRPC)")
 	fmt.Println("0.  Exit")
 	fmt.Println(strings.Repeat("=", 60))
 	fmt.Print("Enter your choice: ")
@@ -108,6 +109,8 @@ func executeExample(choice int) {
 		exampleContext()
 	case 20:
 		exampleWorkerPool()
+	case 21:
+		DemoNetworking()
 	default:
 		fmt.Println("Invalid choice. Please try again.")
 	}
